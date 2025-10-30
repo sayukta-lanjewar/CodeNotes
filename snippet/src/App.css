@@ -1,0 +1,132 @@
+/* Navbar */
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  display: flex;
+  flex-wrap: wrap; /* allow wrapping */
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 25px; /* slightly more left/right padding */
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  z-index: 100;
+}
+
+.logo {
+  color: #fff;
+  font-size: 1.6rem;
+  font-weight: bold;
+  flex: 1 1 auto; /* allow shrinking */
+  min-width: 120px;
+}
+
+.nav-links {
+  display: flex;
+  flex-wrap: wrap; /* wrap buttons to new line */
+  gap: 10px; /* slightly more gap */
+  align-items: center;
+  flex: 2 1 auto;
+  justify-content: flex-end;
+}
+
+.nav-links button {
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  color: #fff;
+  padding: 6px 14px; /* adjusted for better spacing */
+  border-radius: 25px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+  flex-shrink: 0; /* prevent shrinking too much */
+}
+
+.nav-links button:hover {
+  background: rgba(255, 255, 255, 0.4);
+  transform: translateY(-2px);
+}
+
+/* Remove profile icon */
+.profile-icon {
+  display: none;
+}
+
+/* Responsive for smaller screens */
+@media (max-width: 700px) {
+  .navbar {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 12px 20px;
+  }
+
+  .nav-links {
+    width: 100%;
+    justify-content: flex-start;
+    gap: 6px;
+    margin-top: 8px;
+  }
+
+  .nav-links button {
+    flex: 1 1 48%; /* two buttons per row */
+    padding: 6px 8px;
+    font-size: 0.9rem;
+  }
+}
+
+/* Main content background */
+.secondary-bg {
+  background: linear-gradient(135deg, rgba(0, 123, 255, 0.5), rgba(0, 80, 200, 0.5));
+  min-height: 100vh;
+  padding-top: 80px;
+  transition: background 0.5s ease;
+  padding-left: 10px;  
+  padding-right: 10px; 
+}
+
+/* Snippet cards */
+.snippet-card {
+  background: rgba(0, 123, 255, 0.3);
+  border-radius: 15px;
+  padding: 20px;
+  margin: 0 10px 15px 10px; /* horizontal margin added */
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.3);
+  backdrop-filter: blur(8px);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+
+.snippet-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 20px rgba(0, 0, 0, 0.5);
+  background: rgba(0, 123, 255, 0.5);
+}
+
+.snippet-card h3 {
+  margin: 0 0 10px 0;
+  color: #fff;
+}
+
+.snippet-code {
+  background: rgba(0, 0, 0, 0.2);
+  padding: 10px;
+  border-radius: 10px;
+  overflow-x: auto;
+  color: #fff;
+}
+
+.snippet-notes {
+  margin-top: 10px;
+  font-style: italic;
+  color: #e0e0e0;
+}
+
+/* Responsive adjustments for snippet cards */
+@media (max-width: 700px) {
+  .snippet-card {
+    margin-left: 5px;
+    margin-right: 5px;
+    padding: 15px;
+  }
+}

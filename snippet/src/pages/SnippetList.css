@@ -1,0 +1,206 @@
+/* Container for all snippet groups */
+.snippet-list {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Language group title */
+.language-title {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+  color: #2c3e50;
+  border-bottom: 2px solid #bdc3c7;
+  padding-bottom: 5px;
+  transition: color 0.3s ease;
+}
+
+.language-title:hover {
+  color: #3498db;
+}
+
+/* Individual snippet card */
+.snippet-card {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 15px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+  animation: fadeInUp 0.5s ease forwards;
+}
+
+.snippet-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.15);
+  background: #f9f9f9;
+}
+
+/* Snippet title */
+.snippet-card h3 {
+  margin: 0 0 10px;
+  color: #34495e;
+}
+
+/* Language badge */
+.language {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+/* Different colors for each language */
+.language-java {
+  background-color: #f89820;
+}
+.language-html {
+  background-color: #e34c26;
+}
+.language-css {
+  background-color: #264de4;
+}
+.language-javascript {
+  background-color: #f0db4f;
+  color: #333;
+}
+.language-react {
+  background-color: #61dafb;
+  color: #333;
+}
+.language-sql {
+  background-color: #00758f;
+}
+
+/* Code block styling */
+pre {
+  background: #2d2d2d;
+  color: #f8f8f2;
+  padding: 15px;
+  border-radius: 8px;
+  overflow-x: auto;
+  font-family: 'Fira Code', monospace;
+  font-size: 0.9rem;
+}
+
+/* Notes section */
+.notes {
+  margin-top: 10px;
+  padding: 10px;
+  background: #f0f4f8;
+  border-left: 4px solid #3498db;
+  border-radius: 5px;
+  font-size: 0.9rem;
+  color: #2c3e50;
+}
+
+/* No snippets message */
+.no-snippets {
+  font-size: 1.2rem;
+  text-align: center;
+  color: #7f8c8d;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+  0% {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Action buttons container */
+.snippet-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+/* General button styles */
+.snippet-actions button {
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+/* Save button */
+.save-btn {
+  background-color: #27ae60;
+  color: #fff;
+    padding: 8px 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+.save-btn:hover {
+  background-color: #2ecc71;
+}
+
+/* Delete button */
+.delete-btn {
+  background-color: #c0392b;
+  color: #fff;
+    padding: 8px 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+.delete-btn:hover {
+  background-color: #e74c3c;
+}
+
+/* Cancel button */
+.cancel-btn {
+  background-color: #7f8c8d;
+  color: #fff;
+    padding: 8px 12px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+.cancel-btn:hover {
+  background-color: #95a5a6;
+}
+
+/* Inputs for editing */
+/* Make edit inputs stack vertically */
+.edit-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 10px; /* spacing between fields */
+  margin-top: 10px;
+}
+
+/* Edit inputs */
+.edit-input,
+.edit-textarea {
+  width: 100%;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+  font-family: 'Fira Code', monospace;
+  box-sizing: border-box; /* ensures full width inside card */
+}
+
+/* Buttons container in edit mode */
+.edit-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
